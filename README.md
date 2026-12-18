@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Analista de dados com formação em **Análise e Desenvolvimento de Sistemas** (UniCesumar, 2026) e 3 anos de experiência em advocacia previdenciária, onde conferir documentos, cruzar informações e encontrar inconsistências fazia parte do dia a dia.
+Analista de dados cursando **Análise e Desenvolvimento de Sistemas** (UniCesumar, conclusão prevista para o início de 2027), com 3 anos de experiência em advocacia previdenciária, onde conferir documentos, cruzar informações e encontrar inconsistências fazia parte do dia a dia.
 
 Trago esse cuidado para os dados: **antes do dashboard, vem a pergunta "esse número está certo?"**. Trabalho de ponta a ponta, da extração em SQL à entrega em Power BI, com IA generativa como apoio e validação humana do resultado.
 
