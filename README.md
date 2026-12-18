@@ -139,13 +139,4 @@ Os certificados estão em [profissional-data-analyst/certificados](https://githu
 
 </details>
 
-## 📈 Atividade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=BrotherVel&theme=github-dark-blue&hide_border=true&locale=pt_BR&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8">
-    <img src="https://streak-stats.demolab.com/?user=BrotherVel&hide_border=true&locale=pt_BR&ring=0F4C6E&fire=0F4C6E&currStreakLabel=0F4C6E" alt="Sequência de contribuições no GitHub">
-  </picture>
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,55:123B66,100:0D1117&height=110&section=footer" alt=""/>
