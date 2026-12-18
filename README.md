@@ -25,7 +25,7 @@
 
 ## 👋 Sobre mim
 
-Sou analista de dados e passei **3 anos em um escritório de advocacia previdenciária**, onde conferir documentos, cruzar informações e achar inconsistências era rotina. Levei esse olhar para os dados: **antes do dashboard, vem a pergunta "esse número está certo?"**.
+Sou analista de dados e há **3 anos estagio em um escritório de advocacia**, onde organizar informações, controlar prazos e cuidar de cada detalhe é rotina. Levei esse olhar para os dados: **antes do dashboard, vem a pergunta "esse número está certo?"**.
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na UniCesumar (conclusão no início de 2027)
 - 🔎 Foco em **qualidade de dados**: validação, padronização, rastreabilidade e conciliação de totais
