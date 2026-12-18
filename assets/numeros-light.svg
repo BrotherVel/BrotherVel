@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-label="Números: 4,7 mil registros integrados, 38 planilhas diagnosticadas, 2 dashboards publicados, 5 certificações">
+  <style>
+    .card { animation: surgir .7s ease-out backwards; }
+    @keyframes surgir { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+  </style>
+  
+  <g class="card" style="animation-delay:0.15s">
+    <rect x="9.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="9.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
+    <text x="29.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">≈4,7 mil</text>
+    <text x="29.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">registros integrados</text>
+    <text x="29.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">em um relatório real de Power BI</text>
+  </g>
+  <g class="card" style="animation-delay:0.30s">
+    <rect x="234.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="234.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
+    <text x="254.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">38</text>
+    <text x="254.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">planilhas diagnosticadas</text>
+    <text x="254.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">com conferência de totais</text>
+  </g>
+  <g class="card" style="animation-delay:0.45s">
+    <rect x="459.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="459.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
+    <text x="479.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">2</text>
+    <text x="479.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">dashboards publicados</text>
+    <text x="479.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">online, com repositório aberto</text>
+  </g>
+  <g class="card" style="animation-delay:0.60s">
+    <rect x="684.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="684.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
+    <text x="704.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">5</text>
+    <text x="704.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">certificações</text>
+    <text x="704.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">em Power BI, SQL, Python e IA</text>
+  </g>
+</svg>
