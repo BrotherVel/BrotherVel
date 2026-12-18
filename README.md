@@ -139,4 +139,11 @@ Os certificados estão em [profissional-data-analyst/certificados](https://githu
 
 </details>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrotherVel/BrotherVel/output/github-snake-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/BrotherVel/BrotherVel/output/github-snake.svg" alt="Animação das contribuições no GitHub">
+  </picture>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,55:123B66,100:0D1117&height=110&section=footer" alt=""/>
