@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="48" viewBox="0 0 188 48" role="img" aria-label="Ver currículo">
+<style>
+  .fu { animation: fu .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes fu { from { opacity: 0; transform: translateY(10px); } }
+  .fd { animation: fd .9s ease-out backwards; }
+  @keyframes fd { from { opacity: 0; } }
+  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 1s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  .pop { transform-box: fill-box; transform-origin: 50% 50%; animation: pop .45s cubic-bezier(.3,1.6,.5,1) backwards; }
+  @keyframes pop { from { transform: scale(0); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+</style>
+<rect x="1" y="1" width="186" height="46" rx="12" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/><text x="24" y="30" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:700" fill="#0B1B2B">Ver currículo<tspan dx="10" fill="#0B1B2B">→</tspan></text>
+</svg>

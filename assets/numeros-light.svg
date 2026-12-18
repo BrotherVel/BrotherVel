@@ -1,35 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-label="Números: 4,7 mil registros integrados, 38 planilhas diagnosticadas, 2 dashboards publicados, 5 certificações">
-  <style>
-    .card { animation: surgir .7s ease-out backwards; }
-    @keyframes surgir { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
-  </style>
-  
-  <g class="card" style="animation-delay:0.15s">
-    <rect x="9.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-    <rect x="9.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
-    <text x="29.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">≈4,7 mil</text>
-    <text x="29.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">registros integrados</text>
-    <text x="29.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">em um relatório real de Power BI</text>
-  </g>
-  <g class="card" style="animation-delay:0.30s">
-    <rect x="234.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-    <rect x="234.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
-    <text x="254.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">38</text>
-    <text x="254.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">planilhas diagnosticadas</text>
-    <text x="254.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">com conferência de totais</text>
-  </g>
-  <g class="card" style="animation-delay:0.45s">
-    <rect x="459.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-    <rect x="459.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
-    <text x="479.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">2</text>
-    <text x="479.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">dashboards publicados</text>
-    <text x="479.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">online, com repositório aberto</text>
-  </g>
-  <g class="card" style="animation-delay:0.60s">
-    <rect x="684.0" y="8" width="207" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-    <rect x="684.0" y="8" width="4" height="110" rx="2" fill="#0f6e8c"/>
-    <text x="704.0" y="50" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:800" fill="#1f2328">5</text>
-    <text x="704.0" y="76" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#0f6e8c">certificações</text>
-    <text x="704.0" y="98" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px" fill="#59636e">em Power BI, SQL, Python e IA</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-label="Números: 3 anos em ambiente corporativo, 2 dashboards publicados, 38 planilhas diagnosticadas, 5 certificações">
+<style>
+  .fu { animation: fu .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes fu { from { opacity: 0; transform: translateY(10px); } }
+  .fd { animation: fd .9s ease-out backwards; }
+  @keyframes fd { from { opacity: 0; } }
+  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 1s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  .pop { transform-box: fill-box; transform-origin: 50% 50%; animation: pop .45s cubic-bezier(.3,1.6,.5,1) backwards; }
+  @keyframes pop { from { transform: scale(0); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+</style>
+<rect x=".5" y=".5" width="899" height="107" rx="16" fill="#F6F9FB" stroke="#D5DEE6"/>
+<g class="fu" style="animation-delay:0.10s"><text x="112.5" y="54" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:700;letter-spacing:-.8px" fill="#0B1B2B">3 anos</text><text x="112.5" y="80" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px" fill="#52667A">em ambiente corporativo</text></g>
+<line x1="225.0" y1="26" x2="225.0" y2="82" stroke="#D5DEE6"/>
+<g class="fu" style="animation-delay:0.22s"><text x="337.5" y="54" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:700;letter-spacing:-.8px" fill="#0B1B2B">2</text><text x="337.5" y="80" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px" fill="#52667A">dashboards publicados</text></g>
+<line x1="450.0" y1="26" x2="450.0" y2="82" stroke="#D5DEE6"/>
+<g class="fu" style="animation-delay:0.34s"><text x="562.5" y="54" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:700;letter-spacing:-.8px" fill="#0B1B2B">38</text><text x="562.5" y="80" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px" fill="#52667A">planilhas diagnosticadas</text></g>
+<line x1="675.0" y1="26" x2="675.0" y2="82" stroke="#D5DEE6"/>
+<g class="fu" style="animation-delay:0.46s"><text x="787.5" y="54" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:32px;font-weight:700;letter-spacing:-.8px" fill="#0B1B2B">5</text><text x="787.5" y="80" text-anchor="middle" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px" fill="#52667A">certificações</text></g>
 </svg>

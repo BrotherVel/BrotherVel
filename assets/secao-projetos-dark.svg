@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-label="01 PROJETOS: Análises que você pode abrir e conferir">
+<style>
+  .fu { animation: fu .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes fu { from { opacity: 0; transform: translateY(10px); } }
+  .fd { animation: fd .9s ease-out backwards; }
+  @keyframes fd { from { opacity: 0; } }
+  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 1s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  .pop { transform-box: fill-box; transform-origin: 50% 50%; animation: pop .45s cubic-bezier(.3,1.6,.5,1) backwards; }
+  @keyframes pop { from { transform: scale(0); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+</style>
+<g class="fu">
+  <text x="0" y="22" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12.5px;font-weight:700;letter-spacing:2.2px" fill="#2DD4BF">01 — PROJETOS</text>
+  <text x="0" y="62" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:29px;font-weight:700;letter-spacing:-.6px" fill="#E6EEF5">Análises que você pode abrir e conferir</text>
+</g>
+<line x1="0" y1="86" x2="900" y2="86" stroke="#1F3A50"/>
+<rect x="0" y="84.5" width="56" height="3" rx="1.5" fill="#2DD4BF"/>
+</svg>

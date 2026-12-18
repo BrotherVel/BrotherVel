@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-label="Ferramentas — dados: SQL, PostgreSQL, SQL Server, Excel; bi: Power BI, DAX, Power Query, Star schema; código: Python, Pandas, Jupyter, Git e GitHub; qualidade: Validação, Padronização, Deduplicação, Conciliação">
+<style>
+  .fu { animation: fu .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes fu { from { opacity: 0; transform: translateY(10px); } }
+  .fd { animation: fd .9s ease-out backwards; }
+  @keyframes fd { from { opacity: 0; } }
+  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 1s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  .pop { transform-box: fill-box; transform-origin: 50% 50%; animation: pop .45s cubic-bezier(.3,1.6,.5,1) backwards; }
+  @keyframes pop { from { transform: scale(0); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+</style>
+<g class="fu" style="animation-delay:0.00s"><rect x="0.5" y=".5" width="209" height="195" rx="16" fill="#0E1E2E" stroke="#1F3A50"/><text x="20" y="34" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;letter-spacing:2px" fill="#2DD4BF">DADOS</text>
+<rect x="16" y="50" width="178" height="30" rx="8" fill="#12283C"/><circle cx="30" cy="65" r="3.5" fill="#2DD4BF"/><text x="42" y="70" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">SQL</text>
+<rect x="16" y="87" width="178" height="30" rx="8" fill="#12283C"/><circle cx="30" cy="102" r="3.5" fill="#2DD4BF"/><text x="42" y="107" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">PostgreSQL</text>
+<rect x="16" y="124" width="178" height="30" rx="8" fill="#12283C"/><circle cx="30" cy="139" r="3.5" fill="#2DD4BF"/><text x="42" y="144" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">SQL Server</text>
+<rect x="16" y="161" width="178" height="30" rx="8" fill="#12283C"/><circle cx="30" cy="176" r="3.5" fill="#2DD4BF"/><text x="42" y="181" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Excel</text>
+</g>
+<g class="fu" style="animation-delay:0.12s"><rect x="230.5" y=".5" width="209" height="195" rx="16" fill="#0E1E2E" stroke="#1F3A50"/><text x="250" y="34" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;letter-spacing:2px" fill="#2DD4BF">BI</text>
+<rect x="246" y="50" width="178" height="30" rx="8" fill="#12283C"/><circle cx="260" cy="65" r="3.5" fill="#2DD4BF"/><text x="272" y="70" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Power BI</text>
+<rect x="246" y="87" width="178" height="30" rx="8" fill="#12283C"/><circle cx="260" cy="102" r="3.5" fill="#2DD4BF"/><text x="272" y="107" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">DAX</text>
+<rect x="246" y="124" width="178" height="30" rx="8" fill="#12283C"/><circle cx="260" cy="139" r="3.5" fill="#2DD4BF"/><text x="272" y="144" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Power Query</text>
+<rect x="246" y="161" width="178" height="30" rx="8" fill="#12283C"/><circle cx="260" cy="176" r="3.5" fill="#2DD4BF"/><text x="272" y="181" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Star schema</text>
+</g>
+<g class="fu" style="animation-delay:0.24s"><rect x="460.5" y=".5" width="209" height="195" rx="16" fill="#0E1E2E" stroke="#1F3A50"/><text x="480" y="34" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;letter-spacing:2px" fill="#2DD4BF">CÓDIGO</text>
+<rect x="476" y="50" width="178" height="30" rx="8" fill="#12283C"/><circle cx="490" cy="65" r="3.5" fill="#2DD4BF"/><text x="502" y="70" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Python</text>
+<rect x="476" y="87" width="178" height="30" rx="8" fill="#12283C"/><circle cx="490" cy="102" r="3.5" fill="#2DD4BF"/><text x="502" y="107" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Pandas</text>
+<rect x="476" y="124" width="178" height="30" rx="8" fill="#12283C"/><circle cx="490" cy="139" r="3.5" fill="#2DD4BF"/><text x="502" y="144" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Jupyter</text>
+<rect x="476" y="161" width="178" height="30" rx="8" fill="#12283C"/><circle cx="490" cy="176" r="3.5" fill="#2DD4BF"/><text x="502" y="181" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Git e GitHub</text>
+</g>
+<g class="fu" style="animation-delay:0.36s"><rect x="690.5" y=".5" width="209" height="195" rx="16" fill="#0E1E2E" stroke="#2DD4BF"/><text x="710" y="34" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;letter-spacing:2px" fill="#2DD4BF">QUALIDADE</text>
+<rect x="706" y="50" width="178" height="30" rx="8" fill="#12283C"/><circle cx="720" cy="65" r="3.5" fill="#2DD4BF"/><text x="732" y="70" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Validação</text>
+<rect x="706" y="87" width="178" height="30" rx="8" fill="#12283C"/><circle cx="720" cy="102" r="3.5" fill="#2DD4BF"/><text x="732" y="107" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Padronização</text>
+<rect x="706" y="124" width="178" height="30" rx="8" fill="#12283C"/><circle cx="720" cy="139" r="3.5" fill="#2DD4BF"/><text x="732" y="144" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Deduplicação</text>
+<rect x="706" y="161" width="178" height="30" rx="8" fill="#12283C"/><circle cx="720" cy="176" r="3.5" fill="#2DD4BF"/><text x="732" y="181" style="font-family:Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font-size:13.5px;font-weight:600" fill="#C9D6E2">Conciliação</text>
+</g>
+</svg>
